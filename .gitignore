@@ -1,0 +1,12 @@
+/build/
+/dist/
+/out/
+__pycache__/
+
+# Your own settings, which may have a password in them
+/floppy/
+
+# The originals of the bundled pictures: see samples/SOURCES.md
+/samples/*
+!/samples/SOURCES.md
+!/samples/make.sh
